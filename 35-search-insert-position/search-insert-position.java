@@ -9,7 +9,6 @@ class Solution {
                 return mid;
             }else if(nums[mid]>target){
                 high=mid-1;
-    
             }else{
                 low=mid+1;
             }
