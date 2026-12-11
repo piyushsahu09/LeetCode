@@ -10,9 +10,9 @@ class Solution {
             map.put(num,1);
            }   
     }
-    for(int key : map.keySet()){
-        if(map.get(key)>n/2){
-            return key;
+    for(int k : map.keySet()){
+        if(map.get(k)>n/2){
+            return k;
            }
     }
     return 0;
