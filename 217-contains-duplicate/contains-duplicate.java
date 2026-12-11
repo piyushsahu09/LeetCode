@@ -1,15 +1,13 @@
-import java.util.HashSet;
-
 class Solution {
     public boolean containsDuplicate(int[] nums) {
-        HashSet<Integer> seen = new HashSet<>();
-
-        for (int num : nums) {
-            if (!seen.add(num)) {
-                return true; // Duplicate found
+        HashSet<Integer> set = new HashSet<>();
+        for(int num : nums){
+            if(set.contains(num)){
+                return true;
+            }else{
+                set.add(num);
             }
         }
-
-        return false; // Every element is distinct
+        return false;
     }
 }
